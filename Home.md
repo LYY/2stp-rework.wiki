@@ -11,3 +11,4 @@ Refer to the following applications and libraries：
 * [mattrubin/Authenticator](https://github.com/mattrubin/Authenticator)
 * [mattrubin/OneTimePassword](https://github.com/mattrubin/OneTimePassword)
 * [lachlanbell/SwiftOTP](https://github.com/lachlanbell/SwiftOTP)
+* [freeotp-ios](https://github.com/freeotp/freeotp-ios)
