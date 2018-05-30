@@ -6,6 +6,8 @@ This wiki list all technology documentations.
 
 There are [time-based](https://tools.ietf.org/html/rfc6238) and [counter-based](https://tools.ietf.org/html/rfc4226) one-time passwords as standardized in RFC 4226 and 6238.
 
+Must checkout google's wiki: [google-authenticator/wiki](https://github.com/google/google-authenticator/wiki)
+
 Refer to the following applications and libraries：
 
 * [mattrubin/Authenticator](https://github.com/mattrubin/Authenticator)
